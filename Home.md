@@ -4,7 +4,7 @@ Unit tests:
 
 `gradlew test`
 
-UI tests:
+UI functional tests:
 
 `gradlew connectedAndroidTest`
 
