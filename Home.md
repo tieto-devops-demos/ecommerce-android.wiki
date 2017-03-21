@@ -1,8 +1,10 @@
 Welcome to the ecommerce-android wiki!
 
 Unit tests:
-gradlew test
+
+`gradlew test`
 
 UI tests:
-gradlew connectedAndroidTest
+
+`gradlew connectedAndroidTest`
 
